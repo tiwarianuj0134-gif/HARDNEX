@@ -1,0 +1,7 @@
+# the stack lives in infra/docker-compose.yml. Including it here keeps
+# `docker compose up` and the Makefile working from the repository root.
+
+name: iot-project
+
+include:
+  - infra/docker-compose.yml
